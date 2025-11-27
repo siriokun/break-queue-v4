@@ -130,16 +130,13 @@ export function NotBusyScreen({
     <div
       className="bg-[#cf010e] absolute inset-0 z-30"
       data-name="Container"
+      style={{
+        backgroundImage: `url(${ellipseBackground})`,
+        backgroundSize: '101%',
+        backgroundPosition: 'center bottom',
+        backgroundRepeat: 'no-repeat'
+      }}
     >
-      <div
-        className="absolute h-[645px] left-[calc(50%-0.5px)] top-[30px] translate-x-[-50%] w-full"
-        style={{
-          backgroundImage: `url(${ellipseBackground})`,
-          backgroundSize: "101%",
-          backgroundPosition: "center 15px",
-          backgroundRepeat: "no-repeat",
-        }}
-      />
       <Logo />
       <BodyContent onTryAgain={onTryAgain} message={message} />
     </div>

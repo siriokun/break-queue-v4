@@ -2,8 +2,8 @@ import { useState, useRef } from 'react';
 import { motion } from 'motion/react';
 import svgPaths from "../imports/svg-6mfel8ih7t";
 import swipePaths from "../imports/svg-s1d88obyoo";
-import imgProduct from "../../src/assets/bg-can.png";
-import splashImage from "../../src/assets/bg-can-splash.png";
+import imgProduct from "../../src/assets/bg-can2.png";
+import splashImage from "../../src/assets/can-splash.gif";
 
 function KitKatLogo() {
   return (
@@ -78,7 +78,7 @@ function SwipePrompt() {
         animate={{ opacity: [1, 0.6, 1] }}
         transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
       >
-        Swipe to Continue
+        Tired of waiting?<br />Swipe to open the can!
       </motion.p>
     </motion.div>
   );
@@ -144,7 +144,7 @@ export function VideoProductTransition({ onSwipeUp }: VideoProductTransitionProp
       // Delay callback to allow animation to complete
       setTimeout(() => {
         onSwipeUp();
-      }, 1500);
+      }, 2500);
     } else {
       // Reset if swipe wasn't enough
       setSwipeProgress(0);

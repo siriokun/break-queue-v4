@@ -117,23 +117,6 @@ function Header({ onLogoClick, restaurantName, isEligible }: { onLogoClick: () =
   );
 }
 
-function Percent() {
-  return (
-    <div className="bg-[#6e0915] box-border content-stretch flex gap-[2.883px] items-center justify-center mr-[-7.111px] p-[2.883px] relative rounded-[288.288px] shrink-0 size-[28.444px]" data-name="percent">
-      <p className="font-['Intro_Black:Regular',_sans-serif] leading-[1.2] not-italic overflow-ellipsis overflow-hidden relative shrink-0 text-[16.144px] text-center text-nowrap text-white tracking-[-0.3067px] whitespace-pre">%</p>
-    </div>
-  );
-}
-
-function Component15() {
-  return (
-    <div className="box-border content-stretch flex items-end pl-0 pr-[7.111px] py-0 relative shrink-0" data-name="15%">
-      <p className="font-['Intro_Black:Regular',_sans-serif] font-black leading-[1.2] mr-[-7.111px] not-italic overflow-ellipsis overflow-hidden relative shrink-0 text-[60px] text-center text-nowrap text-white tracking-[-1.14px] whitespace-pre">15</p>
-      <Percent />
-    </div>
-  );
-}
-
 function SpikyElement() {
   return (
     <div className="absolute h-[8.702px] left-[191.27px] top-[-12.8px] w-[17.404px]" data-name="Spiky Element">
@@ -172,8 +155,7 @@ function SpikyElement1() {
 function Title() {
   return (
     <div className="content-stretch flex gap-[4px] items-start justify-center relative shrink-0" data-name="Title">
-      <Component15 />
-      <p className="font-['Intro_Black:Regular',_sans-serif] font-black leading-[1.2] not-italic overflow-ellipsis overflow-hidden relative shrink-0 text-[60px] text-center text-nowrap text-white tracking-[-1.14px] whitespace-pre">OFF</p>
+      <p className="font-['Intro_Black:Regular',_sans-serif] font-black leading-[1] not-italic overflow-ellipsis overflow-hidden relative shrink-0 text-[35px] text-center text-nowrap text-white tracking-[-1.14px] whitespace-pre">ENJOY<br />A DRINK!*</p>
       <SpikyElement />
       <div className="absolute flex h-[calc(1px*((var(--transform-inner-width)*0.9659258127212524)+(var(--transform-inner-height)*0.2588190734386444)))] items-center justify-center left-[-7.77px] top-[4.74px] w-[calc(1px*((var(--transform-inner-height)*0.9659258127212524)+(var(--transform-inner-width)*0.258819043636322)))]" style={{ "--transform-inner-width": "14.125", "--transform-inner-height": "6.96875" } as React.CSSProperties}>
         <div className="flex-none rotate-[255deg]">
@@ -189,11 +171,9 @@ function TextContainer() {
     <div className="content-stretch flex flex-col gap-[12px] items-center relative shrink-0 w-full" data-name="Text Container">
       <Title />
       <p className="font-['DM_Sans:Regular',_sans-serif] font-normal leading-[normal] min-w-full relative shrink-0 text-[#f2f2f2] text-[14px] text-center tracking-[-0.266px] w-[min-content]" style={{ fontVariationSettings: "'opsz' 14" }}>
-        Enjoy a discounted drink on us!
+        You deserve a break so
         <br aria-hidden="true" />
-        You deserve a break.
-        <br aria-hidden="true" />
-        Claim your prize now.
+        claim your prize now!
       </p>
     </div>
   );
@@ -215,8 +195,9 @@ function Coupon() {
 function Title1() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-center relative w-[335px]" data-name="Title">
-      <p className="font-['Intro_Black:Regular',_sans-serif] leading-[1.2] min-w-full not-italic relative shrink-0 text-[24px] text-center text-white tracking-[-0.456px] w-[min-content]">CONGRATULATIONS!</p>
+      <p className="font-['Intro_Black:Regular',_sans-serif] font-black leading-[1.2] min-w-full not-italic relative shrink-0 text-[24px] text-center text-white tracking-[-0.456px] w-[min-content]">CONGRATULATIONS!</p>
       <Coupon />
+      <p className="font-['DM_Sans:Regular',_sans-serif] font-normal leading-[normal] min-w-full relative shrink-0 text-[#f2f2f2] text-[14px] text-center tracking-[-0.266px] w-[min-content] rotate-[3deg]">*limited availability</p>
     </div>
   );
 }
@@ -224,7 +205,7 @@ function Title1() {
 function NotEligibleMessage() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-center relative w-[335px]" data-name="Not Eligible">
-      <p className="font-['Intro_Black:Regular',_sans-serif] leading-[1.2] min-w-full not-italic relative shrink-0 text-[24px] text-center text-white tracking-[-0.456px] w-[min-content]">NOT BUSY ENOUGH</p>
+      <p className="font-['Intro_Black:Regular',_sans-serif] font-black leading-[1.2] min-w-full not-italic relative shrink-0 text-[24px] text-center text-white tracking-[-0.456px] w-[min-content]">NOT BUSY ENOUGH</p>
       <div className="box-border content-stretch flex flex-col gap-[16px] h-[160px] items-center justify-center overflow-clip relative rounded-[21.333px] shadow-[0px_0px_16px_0px_rgba(0,0,0,0.25)] shrink-0 w-[300px] bg-[#660016]">
         <div className="content-stretch flex flex-col gap-[12px] items-center relative shrink-0 w-full px-4" data-name="Text Container">
           <p className="font-['DM_Sans:Regular',_sans-serif] font-normal leading-[normal] relative shrink-0 text-[#f2f2f2] text-[16px] text-center tracking-[-0.266px]" style={{ fontVariationSettings: "'opsz' 14" }}>
@@ -240,10 +221,10 @@ function NotEligibleMessage() {
 
 function CouponDisplay({ isEligible, onLogoClick, restaurantName }: { isEligible: boolean; onLogoClick: () => void; restaurantName: string }) {
   return (
-    <div className="content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full" data-name="Coupon">
+    <div className="content-stretch flex flex-col gap-[120px] items-center relative shrink-0 w-full" data-name="Coupon">
       <Header onLogoClick={onLogoClick} restaurantName={restaurantName} isEligible={isEligible} />
       <div className="flex h-[calc(1px*((var(--transform-inner-width)*0.08715574443340302)+(var(--transform-inner-height)*0.9961947202682495)))] items-center justify-center relative shrink-0 w-[calc(1px*((var(--transform-inner-height)*0.08715574443340302)+(var(--transform-inner-width)*0.9961947202682495)))]" style={{ "--transform-inner-width": "334.984375", "--transform-inner-height": "204.765625" } as React.CSSProperties}>
-        <div className="flex-none rotate-[355deg]">
+        <div className="flex-none rotate-[-5deg]">
           {isEligible ? <Title1 /> : <NotEligibleMessage />}
         </div>
       </div>
@@ -263,7 +244,9 @@ function Button({ isEligible }: { isEligible: boolean }) {
       <div className={`flex flex-col font-['DM_Sans:Black',_sans-serif] font-bold justify-center leading-[0] relative shrink-0 text-[18px] text-nowrap tracking-[-0.38px] ${
         isEligible ? 'text-[#cf010e]' : 'text-gray-500'
       }`} style={{ fontVariationSettings: "'opsz' 14" }}>
-        <p className="leading-[normal] whitespace-pre">Claim Now!</p>
+        <a href="https://wa.me/628001821028" className="leading-[normal] whitespace-pre">
+          Claim now in whatsapp
+        </a>
       </div>
     </button>
   );
@@ -287,12 +270,12 @@ function DescriptionContainer({ isEligible }: { isEligible: boolean }) {
           <br aria-hidden="true" />
         </span>
         <span className="font-['DM_Sans:Bold',_sans-serif] font-bold" style={{ fontVariationSettings: "'opsz' 14" }}>
-          KitKat Can
+          KitKat's Ready to Drink
         </span>
         <span>
           {` and`}
           <br aria-hidden="true" />
-          take a break from your long queue.
+          take a break in your long queue.
         </span>
       </p>
       <ButtonContainer isEligible={isEligible} />
@@ -435,19 +418,15 @@ export function RestaurantDetails({ restaurant, onLogoClick }: RestaurantDetails
   }
 
   return (
-    <div className="bg-[#cf010e] absolute inset-0 z-30" data-name="Container">
+    <div className="bg-[#cf010e] absolute inset-0 z-30" data-name="Container"
+      style={{
+        backgroundImage: `url(${ellipseBackground})`,
+        backgroundSize: '101%',
+        backgroundPosition: 'center bottom',
+        backgroundRepeat: 'no-repeat'
+      }}>
       <div className="flex flex-col items-center size-full">
         <div className="box-border content-stretch flex flex-col items-center justify-between pb-[56px] pt-[24px] px-[20px] relative size-full">
-          <div 
-            className="absolute h-[645px] left-[calc(50%-0.5px)] top-[30px] translate-x-[-50%] w-full" 
-            data-name="Ellipse Background"
-            style={{
-              backgroundImage: `url(${ellipseBackground})`,
-              backgroundSize: '101%',
-              backgroundPosition: 'center 15px',
-              backgroundRepeat: 'no-repeat'
-            }}
-          />
           
           {error ? (
             <div className="flex items-center justify-center h-full relative">
